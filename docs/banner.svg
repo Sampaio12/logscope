@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="180" viewBox="0 0 860 180">
+<rect width="100%" height="100%" rx="12" fill="#0b1220"/>
+<text x="40" y="78" font-family="system-ui,sans-serif" font-size="46" font-weight="700" fill="#7fdbca">LogScope</text>
+<text x="40" y="118" font-family="system-ui,sans-serif" font-size="19" fill="#d6deeb">Offline log analyzer &amp; anomaly reporter — Apache/Nginx · JSON · syslog · stdlib only</text>
+<text x="40" y="148" font-family="system-ui,sans-serif" font-size="14" fill="#8fa3bf">Brute-force · 5xx bursts · slow requests · top talkers — in one command, with zero uploads</text>
+</svg>
