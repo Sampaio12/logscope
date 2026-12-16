@@ -1,0 +1,6 @@
+{
+  "brute_force_count": 10,
+  "error_rate_percent": 20.0,
+  "top_ip_share_percent": 40.0,
+  "slow_ms": 2000.0
+}
