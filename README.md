@@ -138,7 +138,7 @@ logscope/
   tests/                 20 tests (parsers, analysis, reports, CLI e2e)
   examples/              sample log with planted anomalies + config example
   docs/                  architecture, banner, real terminal output
-  TESTES.md              full test matrix (MUSE ELITE format)
+  TESTES.md              full test matrix (VOID ELITE format)
 ```
 
 Architecture details: [docs/architecture.md](docs/architecture.md).
